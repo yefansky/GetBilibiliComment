@@ -1,0 +1,44 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Bilibili: 抓取评论（主入口，需登录会弹窗）",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/bilibili_comments.py",
+      "cwd": "${workspaceFolder}",
+      "args": ["BV1xm411k77c"],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Bilibili: 抓取评论（匿名，不弹登录）",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/bilibili_comments.py",
+      "cwd": "${workspaceFolder}",
+      "args": ["BV1xm411k77c", "--no-login-gui"],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Bilibili: 抓取评论（自定义参数）",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/bilibili_comments.py",
+      "cwd": "${workspaceFolder}",
+      "args": [],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Bilibili: Cookie 登录（GUI，可单独打开）",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/bilibili_cookie_login.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

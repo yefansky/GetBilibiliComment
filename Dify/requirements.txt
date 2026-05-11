@@ -1,0 +1,5 @@
+# Dify 子目录：Cookie 获取器 + 评论节点共用
+bilibili-api-python>=16.0.0
+aiohttp>=3.9.0
+pillow>=10.0.0
+flask>=3.0.0
